@@ -1,0 +1,9 @@
+{
+  "type": "plugin",
+  "runner": "node",
+  "owner": "karmakazi",
+  "name": "datetime",
+  "revision": 1,
+  "dependencies": [],
+  "tags": ["datetime", "tools"]
+}

@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+datetime-plugin/node_modules/
+datetime-plugin/dist/
+datetime-plugin/.lmstudio/
